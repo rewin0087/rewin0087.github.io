@@ -1,0 +1,34 @@
+<section id="stack">
+  <h2 data-reveal="wipe">Ruby first, full stack</h2>
+  <p class="lede">Rails is where I am strongest. I also build the front end, and services in Node.js and Python when they fit better.</p>
+  <div class="stack">
+    <div class="panel ruby" data-reveal>
+      {% include gem.html class="stone" %}
+      <div>
+        <h3>Ruby on Rails</h3>
+        <p><span data-start-year="2012">{{ site.time | date: "%Y" | minus: 2012 }}</span> years of building APIs, platforms and e-commerce, with Hanami, GraphQL and RSpec alongside.</p>
+      </div>
+    </div>
+    <div class="panel" data-reveal>
+      <h3>Frontend</h3>
+      <ul>
+        <li>{% include gem.html class="stone" color="#149eca" %} React</li>
+        <li>{% include gem.html class="stone" color="#a02bd1" %} Angular</li>
+        <li>{% include gem.html class="stone" color="#2fa674" %} Vue.js</li>
+      </ul>
+    </div>
+    <div class="panel" data-reveal>
+      <h3>Node.js</h3>
+      <ul>
+        <li>{% include gem.html class="stone" color="#5a9a3c" %} Express.js</li>
+        <li>{% include gem.html class="stone" color="#5a9a3c" %} Koa.js</li>
+      </ul>
+    </div>
+    <div class="panel" data-reveal>
+      <h3>Python</h3>
+      <ul>
+        <li>{% include gem.html class="stone" color="#e0a100" %} FastAPI</li>
+      </ul>
+    </div>
+  </div>
+</section>

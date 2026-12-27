@@ -1,0 +1,12 @@
+<!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem {{ include.class }}"{% if include.mode %} data-gem="{{ include.mode }}"{% endif %}{% if include.color %} style="--gem:{{ include.color }}"{% endif %} viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>

@@ -1,72 +1,17 @@
-<div class="about-me dark section" id="about">
-  <div class="container">
-    <div class="row mb-5 align-items-end">
-      <div class="col-lg-7">
-        <p class="eyebrow">About</p>
-        <h1 class="white-title title mb-3">Who I Am</h1>
-        <p class="about-lede">Seasoned fullstack engineer delivering scalable web products, API platforms, and high-converting e-commerce experiences.</p>
-      </div>
-      <div class="col-lg-5 text-lg-end">
-        <div class="about-tags">
-          <span class="tag">Ruby on Rails</span>
-          <span class="tag">Node.js</span>
-          <span class="tag">GraphQL</span>
-          <span class="tag">Shopify</span>
-          <span class="tag">React</span>
-          <span class="tag">Docker</span>
-        </div>
-      </div>
+<section id="about">
+  <h2 data-reveal="wipe">Who I am</h2>
+  <div class="about panel" data-reveal>
+    <img src="/assets/images/me.jpg" width="231" height="267" alt="Erwin Seribo" loading="lazy">
+    <div class="prose">
+      <p class="lede">I deliver reliable, maintainable software for teams that care about performance and long-term stability.</p>
+      <p>Ruby on Rails is my home ground, and I work across the full stack: front ends in React, Next.js, Angular and Vue.js, and services in Node.js with Express.js and Koa.js, or Python with FastAPI.</p>
+      <p>I mentor teams, refine delivery workflows, and consistently ship ahead of schedule. I use AI tools like Claude Code and Cursor to move faster while maintaining quality.</p>
     </div>
-    <div class="row g-4 align-items-center">
-      <div class="col-lg-4">
-        <div class="about-card">
-          <div class="about-photo-wrap">
-            <img src="/assets/images/me.jpg" class="about-photo" alt="Erwin Seribo">
-          </div>
-          <div class="about-meta">
-            <h3>Erwin Seribo</h3>
-            <p>Fullstack Software Engineer</p>
-          </div>
-          <div class="about-stats">
-            <div class="stat">
-              <span class="stat-value"><span class="exp-year" data-start-year="2012"></span>+</span>
-              <span class="stat-label">Years experience</span>
-            </div>
-            <div class="stat">
-              <span class="stat-value">30+</span>
-              <span class="stat-label">Projects shipped</span>
-            </div>
-            <div class="stat">
-              <span class="stat-value">6</span>
-              <span class="stat-label">Core platforms</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-lg-8">
-        <div class="about-panel">
-          <p class="text-content">I design and deliver reliable, maintainable software for teams that prioritize user experience, performance, and long-term stability.</p>
-          <p class="text-content">My core stack includes Ruby on Rails, Node.js, GraphQL, Shopify, Express.js, Koa.js, FastAPI and modern front-end frameworks such as ReactJs, NextJs, VueJs, and AngularJs. Using styling libraries like Tailwind CSS, ChadCN and Material CSS</p>
-          <p class="text-content">I thrive in collaborative environments, mentoring teams, refining delivery workflows, and consistently shipping ahead of schedule.</p>
-          <p class="text-content">I also leverage AI-assisted development with tools like GitHub Copilot, VS Code AI agents, and vibe coding practices to accelerate delivery while maintaining quality.</p>
-          <div class="about-highlights">
-            <div class="highlight">
-              <h4>Product engineering</h4>
-              <p>Turn business goals into scalable architectures and polished user experiences.</p>
-            </div>
-            <div class="highlight">
-              <h4>System reliability</h4>
-              <p>Design API and data flows that are resilient, observable, and secure.</p>
-            </div>
-          </div>
-          <div class="about-actions d-flex flex-column flex-sm-row gap-3">
-            <a class="btn btn-outline-light scroll-to" href="#hire">Let us collaborate</a>
-            <a class="btn btn-primary scroll-to" href="#works">Explore my work</a>
-          </div>
-        </div>
-      </div>
-    </div>
+    <dl class="facts">
+      <div><dt>Years of experience</dt><dd><span data-start-year="2012">{{ site.time | date: "%Y" | minus: 2012 }}</span>+</dd></div>
+      <div><dt>Projects shipped</dt><dd>30+</dd></div>
+      <div><dt>Client countries</dt><dd>9</dd></div>
+      <div><dt>Target uptime</dt><dd>99.9%</dd></div>
+    </dl>
   </div>
-  {% include stars.html %}
-</div>
+</section>

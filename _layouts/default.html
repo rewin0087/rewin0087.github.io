@@ -1,33 +1,34 @@
 <!doctype html>
-<html>
+<html lang="en" data-skin="glass">
   <head>
     <meta charset="utf-8">
     <title>{{ page.title }}</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta property="og:site_name" content="Erwin Seribo - Fullstack software developer">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="Erwin Seribo is a senior Ruby engineer in the Philippines, building full stack platforms with Ruby on Rails, Node.js, Python, React, Angular and Vue.js.">
+    <meta property="og:site_name" content="Erwin Seribo - Senior Ruby engineer, full stack">
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="Erwin Seribo - Fullstack Software Developer">
+    <meta property="og:title" content="Erwin Seribo - Senior Ruby Engineer, Full Stack">
     <meta property="og:url" content="https://rewin0087.github.io/">
     <meta property="og:image" content="https://rewin0087.github.io/assets/images/me.jpg">
-    <meta property="og:description" content="My name is Erwin Seribo and I am a passionate fullstack software developer who love’s programming especially ruby and nodejs language.">
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+    <meta property="og:description" content="Senior Ruby engineer working across the full stack: Ruby on Rails, Node.js, Python, React, Angular and Vue.js.">
+    <script>
+      // Runs before first paint, so the saved skin never flashes and content stays visible without JS.
+      document.documentElement.classList.add("js")
+      try { document.documentElement.dataset.skin = localStorage.getItem("skin") || "glass" } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
     <link rel="stylesheet" href="{{ 'assets/css/style.css' | relative_url }}">
-
-    <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+    <script defer src="{{ 'assets/js/app.js' | relative_url }}"></script>
   </head>
   <body>
-    <header>
-      {% include header.html %}
-    </header>
-    <div class="content">
+    <a class="skip" href="#main">Skip to content</a>
+    {% include backdrop.html %}
+    {% include header.html %}
+    <main id="main">
       {{ content }}
-    </div>
-    <footer>
-      {% include footer.html %}
-    </footer>
-    <script src="{{ 'assets/js/app.js' | relative_url }}"></script>
-    <script src="{{ 'assets/js/txrotate.js' | relative_url }}"></script>
+    </main>
+    {% include statusbar.html %}
   </body>
 </html>

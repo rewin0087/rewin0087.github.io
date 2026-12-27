@@ -1,67 +1,35 @@
-<div class="my-career section" id="career">
-  <div class="container">
-    <div class="row align-items-center g-5">
-      <div class="col-lg-7">
-        <p class="eyebrow">Career</p>
-        <h1 class="black-title title mb-3">What I Do</h1>
-        <p class="career-lede">Strategic delivery partner focused on end-to-end execution, stakeholder alignment, and measurable impact.</p>
-        <div class="career-list">
-          <div class="career-item">
-            <span class="career-icon">01</span>
-            <h4>Discovery to delivery</h4>
-            <p>Translate business goals into scoped roadmaps, technical plans, and delivery milestones.</p>
-          </div>
-          <div class="career-item">
-            <span class="career-icon">02</span>
-            <h4>Quality and observability</h4>
-            <p>Build with testing, monitoring, and incident readiness to protect uptime and trust.</p>
-          </div>
-          <div class="career-item">
-            <span class="career-icon">03</span>
-            <h4>Technical leadership</h4>
-            <p>Drive standards, code reviews, and documentation that keep teams aligned and fast.</p>
-          </div>
-        </div>
-      </div>
+<section id="career">
+  <h2 data-reveal="wipe">How I work</h2>
+  <p class="lede">I build with AI tools like Claude Code and Cursor. They speed up the work, and people approve the plan, the code and the release.</p>
 
-      <div class="col-lg-5">
-        <div class="career-panel">
-          <div class="panel-header">
-            <span class="panel-dot"></span>
-            <span class="panel-dot"></span>
-            <span class="panel-dot"></span>
-            <span class="panel-title">Delivery Console</span>
-            <span class="panel-status">Live</span>
-          </div>
-          <div class="panel-body">
-            <div class="career-metrics">
-              <div class="metric">
-                <span class="metric-value"><span class="exp-year" data-start-year="2012"></span>+</span>
-                <span class="metric-label">Years in production</span>
-              </div>
-              <div class="metric">
-                <span class="metric-value">99.9%</span>
-                <span class="metric-label">Target uptime</span>
-              </div>
-              <div class="metric">
-                <span class="metric-value">24/7</span>
-                <span class="metric-label">Ops readiness</span>
-              </div>
-            </div>
-            <div class="career-stack">
-              <span class="stack-pill">Discovery</span>
-              <span class="stack-pill">QA Strategy</span>
-              <span class="stack-pill">SLOs</span>
-              <span class="stack-pill">Monitoring</span>
-              <span class="stack-pill">Release Mgmt</span>
-            </div>
-            <div class="career-code">
-              <p class="code-title">Execution loop</p>
-              <pre><code>Align -> Design -> Build -> Validate -> Scale</code></pre>
-            </div>
-          </div>
-        </div>
-      </div>
+  <div class="panel editor workflow" data-reveal>
+    <p class="tab">workflow.rb</p>
+    <div class="spec-body">
+      <p class="spec-title">loop <b>do</b></p>
+      <ol data-flow>
+        <li><h3>Understand</h3><p>Start from the raw requirements for the feature or bug.</p></li>
+        <li><h3>Plan</h3><p>Investigate with Claude Code, using skills I have refined to match the way I work. The result is a detailed plan with a to-do list, caveats and the factors to weigh.</p></li>
+        <li><h3>Propose</h3><p>Share the plan before writing any code.</p><strong>Plan approved</strong></li>
+        <li><h3>Build</h3><p>Implement and enhance the ticket, benchmark it, explore edge cases, and write the tests.</p></li>
+        <li><h3>Verify</h3><p>Review my own code and run my own QA, then write the implementation summary, QA notes and testing scenarios.</p></li>
+        <li><h3>Review</h3><p>Raise a pull request with a complete overview and address every review comment.</p><strong>Code approved</strong></li>
+        <li><h3>Stage</h3><p>Test on staging.</p><strong>QA signed off</strong></li>
+        <li><h3>Ship</h3><p>Merge and deploy through the deployment pipeline, then pick up the next ticket.</p></li>
+      </ol>
+      <p class="spec-title"><b>end</b></p>
     </div>
   </div>
-</div>
+
+  <div class="panel editor specs" data-reveal>
+    <p class="tab">rspec --format documentation</p>
+    <div class="spec-body">
+      <p class="spec-title">Erwin, as a senior engineer</p>
+      <ul data-flow>
+        <li><h3>Discovery to delivery</h3><p>translates business goals into scoped roadmaps, technical plans and delivery milestones</p></li>
+        <li><h3>Quality and observability</h3><p>builds with testing, monitoring and incident readiness to protect uptime and trust</p></li>
+        <li><h3>Technical leadership</h3><p>drives standards, code reviews and documentation that keep teams aligned and fast</p></li>
+      </ul>
+      <p class="spec-end">Finished in <span data-start-year="2012">{{ site.time | date: "%Y" | minus: 2012 }}</span> years. <strong>3 examples, 0 failures</strong></p>
+    </div>
+  </div>
+</section>

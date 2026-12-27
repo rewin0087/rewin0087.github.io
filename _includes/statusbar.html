@@ -1,0 +1,13 @@
+<div class="statusbar">
+  <span class="progress" aria-hidden="true"></span>
+  <span class="where" aria-hidden="true">~/<span id="where">home</span></span>
+  <span class="percent" id="percent" aria-hidden="true">0%</span>
+  <fieldset class="skins">
+    <legend>Skin</legend>
+    {% assign skins = "glass:Glass,crystal:Crystal,dark-glass:Dark Glass,rainbow:Rainbow,blue-light:Blue Light" | split: "," %}
+    {% for skin in skins %}{% assign s = skin | split: ":" %}
+    <label title="{{ s[1] }}"><input type="radio" name="skin" value="{{ s[0] }}" aria-label="{{ s[1] }}"{% if forloop.first %} checked{% endif %}></label>
+    {% endfor %}
+    <output id="skin-name" aria-hidden="true">Glass</output>
+  </fieldset>
+</div>

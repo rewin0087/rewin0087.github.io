@@ -1,0 +1,47 @@
+# since: first year of use (years are worked out from it), or years: a fixed number. level: bar length in %.
+# A group can carry one since and a note for all its skills instead; those skills only need a name.
+- group: Backend
+  skills:
+    - { name: "Ruby, Rails, Hanami", since: 2012, level: 90 }
+    - { name: "RSpec, Cucumber, Capybara", since: 2012, level: 90 }
+    - { name: "REST, SOAP", since: 2012, level: 90 }
+    - { name: "GraphQL", since: 2012, level: 80 }
+    - { name: "MySQL, Postgres, SQLite, Cassandra, MariaDB", years: 10, level: 80 }
+    - { name: "Express.js, Koa.js, FastAPI", years: 2, level: 70 }
+    - { name: "Kafka", years: 2, level: 70 }
+- group: AI-assisted development
+  since: 2023
+  note: I build Claude Code skills that automate the instructions I would otherwise repeat during development, and I keep learning new ways to work with AI.
+  skills:
+    - { name: "Claude Code" }
+    - { name: "Claude Code skills" }
+    - { name: "AI agents" }
+    - { name: "Agentic AI" }
+    - { name: "MCP" }
+- group: Platform and process
+  skills:
+    - { name: "Web development", since: 2012, level: 90 }
+    - { name: "Agile, Scrum, Kanban", since: 2012, level: 90 }
+    - { name: "Git", since: 2012, level: 90 }
+    - { name: "Heroku, Digital Ocean, Azure", since: 2013, level: 80 }
+    - { name: "AWS (EC2, RDS, S3, Route 53, CloudFront, ECS, CloudWatch)", since: 2014, level: 80 }
+    - { name: "Jira, Trello, Asana, Notion", since: 2014, level: 80 }
+- group: Frontend
+  skills:
+    - { name: "JavaScript, jQuery", since: 2012, level: 90 }
+    - { name: "HTML, CSS, Less, Sass", since: 2014, level: 90 }
+    - { name: "Tailwind CSS, shadcn/ui, Materialize, Bootstrap", since: 2014, level: 90 }
+    - { name: "Node.js, TypeScript, ES6", since: 2016, level: 80 }
+    - { name: "React, Next.js", since: 2016, level: 80 }
+    - { name: "Angular, Vue, Jest, Jasmine", years: 5, level: 80 }
+- group: Also worked with
+  skills:
+    - { name: "Vagrant, VirtualBox", years: 8, level: 80 }
+    - { name: "SVN", years: 1, level: 80 }
+    - { name: "Docker, Kubernetes, Helm", years: 5, level: 70 }
+    - { name: "Java", years: 5, level: 70 }
+    - { name: "Android development", years: 5, level: 70 }
+    - { name: "PHP, Laravel", years: 5, level: 70 }
+    - { name: "Shopify, Shopify API and apps", years: 2, level: 70 }
+    - { name: "Python", years: 2, level: 60 }
+    - { name: "Elixir, Phoenix", years: 1, level: 50 }

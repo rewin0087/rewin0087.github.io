@@ -1,0 +1,35 @@
+<section class="hero" id="home">
+  <div>
+    <h1>Erwin Seribo</h1>
+    <p class="role">Senior Ruby engineer, full stack</p>
+    <p class="lede">I build platforms end to end, from Rails APIs and data flows to the React, Angular and Vue.js front ends that use them. In production since 2012.</p>
+    <div class="actions">
+      <a class="button" href="#hire">Work with me</a>
+      <a class="button quiet" href="#works">View my work</a>
+    </div>
+  </div>
+
+  <div class="stage">
+    {% include gem.html mode="open" %}
+    <div class="stones" aria-hidden="true">
+      <i data-parallax="-0.35" style="left:4%; top:34%; width:3.4rem">{% include gem.html class="stone" color="#149eca" %}</i>
+      <i data-parallax="0.25" style="left:19%; top:4%; width:2.3rem">{% include gem.html class="stone" color="#a02bd1" %}</i>
+      <i data-parallax="-0.2" style="left:95%; top:0; width:2.7rem">{% include gem.html class="stone" color="#2fa674" %}</i>
+      <i data-parallax="0.3" style="left:20%; top:62%; width:1.9rem">{% include gem.html class="stone" color="#e0a100" %}</i>
+    </div>
+    <div class="panel editor console" data-parallax="0.08">
+      <p class="tab">rails console</p>
+      <div class="log" id="log" role="log" aria-label="Console output" tabindex="0">
+        <p>erwin = Engineer.find_by(github: "rewin0087")</p>
+        <output>#&lt;Engineer name: "Erwin Seribo", level: "senior",
+  language: "Ruby", works_on: "full stack", since: 2012&gt;</output>
+      </div>
+      <div class="commands" role="group" aria-label="Run a command">
+        <button type="button">erwin.stack</button>
+        <button type="button">erwin.years_with(:rails)</button>
+        <button type="button">erwin.industries</button>
+        <button type="button">erwin.available?</button>
+      </div>
+    </div>
+  </div>
+</section>

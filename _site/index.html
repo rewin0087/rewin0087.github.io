@@ -1,1034 +1,597 @@
 <!doctype html>
-<html>
+<html lang="en" data-skin="glass">
   <head>
     <meta charset="utf-8">
-    <title>Erwin Seribo - Fullstack Software Developer</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta property="og:site_name" content="Erwin Seribo - Fullstack software developer">
+    <title>Erwin Seribo - Senior Ruby Engineer, Full Stack</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="Erwin Seribo is a senior Ruby engineer in the Philippines, building full stack platforms with Ruby on Rails, Node.js, Python, React, Angular and Vue.js.">
+    <meta property="og:site_name" content="Erwin Seribo - Senior Ruby engineer, full stack">
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="Erwin Seribo - Fullstack Software Developer">
+    <meta property="og:title" content="Erwin Seribo - Senior Ruby Engineer, Full Stack">
     <meta property="og:url" content="https://rewin0087.github.io/">
     <meta property="og:image" content="https://rewin0087.github.io/assets/images/me.jpg">
-    <meta property="og:description" content="My name is Erwin Seribo and I am a passionate fullstack software developer who love’s programming especially ruby and nodejs language.">
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+    <meta property="og:description" content="Senior Ruby engineer working across the full stack: Ruby on Rails, Node.js, Python, React, Angular and Vue.js.">
+    <script>
+      // Runs before first paint, so the saved skin never flashes and content stays visible without JS.
+      document.documentElement.classList.add("js")
+      try { document.documentElement.dataset.skin = localStorage.getItem("skin") || "glass" } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
     <link rel="stylesheet" href="/assets/css/style.css">
-
-    <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+    <script defer src="/assets/js/app.js"></script>
   </head>
   <body>
-    <header>
-      <div class="header-content pt-3 pb-3">
-  <header class="navbar navbar-expand-lg bd-navbar sticky-top site-header">
-    <nav class="container-xxl bd-gutter flex-wrap flex-lg-nowrap align-items-center" aria-label="Main navigation">
-      <div class="d-lg-none" style="width: 1.5rem;"></div>
-
-      <a class="navbar-brand p-0 me-0 me-lg-3 d-flex align-items-center" href="/" aria-label="Home">
-        <img class="brand-mark" src="/assets/images/logo.png" alt="Erwin Seribo" />
-        <span class="brand-text">
-          <span class="brand-name">Erwin Seribo</span>
-          <span class="brand-role">Software Engineer</span>
-        </span>
-      </a>
-
-      <div class="d-flex">
-        <button class="d-flex d-lg-none order-3 p-2 mobile-menu-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#bdNavbar" aria-controls="bdNavbar" aria-label="Toggle navigation">
-          <span class="menu-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M8 14H40" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-              <path d="M8 24H32" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-              <path d="M8 34H40" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-            </svg>
-          </span>
-        </button>
-      </div>
-
-      <div class="offcanvas-lg offcanvas-end flex-grow-1" tabindex="-1" id="bdNavbar" aria-labelledby="bdNavbarOffcanvasLabel" data-bs-scroll="true">
-        <div class="offcanvas-header px-4 pb-0">
-          <h5 class="offcanvas-title black-white d-flex align-items-center" id="bdNavbarOffcanvasLabel">
-            <img class="brand-mark" src="/assets/images/logo.png" alt="Erwin Seribo" />
-            <span class="brand-text">
-              <span class="brand-name">Erwin Seribo</span>
-              <span class="brand-role">Software Engineer</span>
-            </span>
-          </h5>
-          <a type="button" class="btn-close btn-close-black" data-bs-dismiss="offcanvas" aria-label="Close" data-bs-target="#bdNavbar"></a>
-        </div>
-
-        <div class="offcanvas-body p-4 pt-0 p-lg-0">
-          <hr class="d-lg-none text-white-50">
-          <ul class="navbar-nav flex-row flex-wrap bd-navbar-nav align-items-center nav-main">
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 scroll-to" href="#home">Home</a>
-            </li>
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 scroll-to" aria-current="true" href="#about">About</a>
-            </li>
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 scroll-to" href="#career">Career</a>
-            </li>
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 scroll-to" href="#expertise">Expertise</a>
-            </li>
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 scroll-to" href="#skills">Skills</a>
-            </li>
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 scroll-to" href="#works" >Works</a>
-            </li>
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 scroll-to" href="#location" >Location</a>
-            </li>
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 scroll-to" href="#tools" >Tools</a>
-            </li>
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 scroll-to nav-cta" href="#hire">Hire Me!</a>
-            </li>
-          </ul>
-
-          <hr class="d-lg-none text-white-50">
-
-          <ul class="navbar-nav flex-row flex-wrap ms-md-auto">
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 social-icon" href="https://www.linkedin.com/in/erwin-seribo-baab306a/" target="_blank" aria-label="LinkedIn">
-                <img src="/assets/images/linkedin.png" alt="LinkedIn" />
-              </a>
-            </li>
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 social-icon" href="https://github.com/rewin0087" target="_blank" aria-label="GitHub">
-                <img src="/assets/images/github.png" alt="Github" />
-              </a>
-            </li>
-
-            <li class="nav-item py-2 py-lg-1 col-12 col-lg-auto">
-              <div class="vr d-none d-lg-flex h-100 mx-lg-2 black-white"></div>
-              <hr class="d-lg-none my-2 black-white-50">
-            </li>
-
-            <li class="nav-item col-6 col-lg-auto">
-              <a class="nav-link py-2 px-0 px-lg-2 social-icon" href="mailto:erwin_rulezzz87@yahoo.com" aria-label="Email">
-                <img src="/assets/images/email.png" alt="Send me email" />
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-  </header>
-</div>
-<div class="progress-container">
-  <div class="progress-bar" id="on-scroll-progress"></div>
+    <a class="skip" href="#main">Skip to content</a>
+    <!-- Ruby syntax drifting behind the glass -->
+<div class="backdrop" aria-hidden="true">
+  <span data-parallax="-0.3" style="top:13%; left:-3%; --size:26rem; --ink:var(--ink-2)">|x|</span>
+  <span data-parallax="0.3" style="top:26%; right:-2%; --size:30rem; --ink:var(--ink-3)">=&gt;</span>
+  <span data-parallax="-0.35" style="top:40%; left:0; --size:34rem; --ink:var(--ink-1)">::</span>
+  <span data-parallax="0.35" style="top:54%; right:0; --size:32rem; --ink:var(--ink-2)">&amp;.</span>
+  <span data-parallax="-0.3" style="top:69%; left:-3%; --size:34rem; --ink:var(--ink-3)">[ ]</span>
+  <span data-parallax="0.2" style="top:83%; right:-2%; --size:26rem; --ink:var(--ink-1)">end</span>
 </div>
 
-    </header>
-    <div class="content">
-      <div class="banner section" id="home">
-  <div class="banner-cover d-flex align-items-center justify-content-center text-center">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-9 intro-banner">
-          <div class="hero-badge">Available for selective projects</div>
-          <h3 class="eyebrow">Hi, I am</h3>
-          <h1 class="mb-3 hero-title"><span class="code-mark">&lt;</span>Erwin Seribo<span class="code-mark">/&gt;</span></h1>
-          <p class="hero-subtitle">Fullstack Software Engineer focused on sleek product experiences and robust systems.</p>
-          <h2 class="txt-tech"><span class="txt-rotate" data-period="2000" data-fixed="I develop Web applications" data-rotate='["I craft product-ready web platforms", "I architect secure, scalable APIs", "I build high-performance single-page apps", "I optimize e-commerce experiences", "I ship reliable cloud-ready systems"]'></span></h2>
-          <div class="hero-actions d-flex flex-column flex-sm-row justify-content-center gap-3">
-            <a class="btn btn-primary scroll-to" href="#hire">Let us work together</a>
-            <a class="btn btn-outline-dark scroll-to" href="#works">View my work</a>
-          </div>
-        </div>
+    <header class="site-header">
+  <a class="logo" href="#home" aria-label="Erwin Seribo, back to top">&lt;E.S<i>/</i>&gt;</a>
+  <button class="menu-button" type="button" popovertarget="menu">Menu</button>
+  <nav id="menu" popover aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#stack">Stack</a>
+    <a href="#career">How I work</a>
+    <a href="#system">Systems</a>
+    <a href="#skills">Skills</a>
+    <a href="#works">Work</a>
+    <a href="#location">Location</a>
+    <a href="#tools">Tools</a>
+    <a href="#hire">Hire me</a>
+  </nav>
+</header>
+
+    <main id="main">
+      <section class="hero" id="home">
+  <div>
+    <h1>Erwin Seribo</h1>
+    <p class="role">Senior Ruby engineer, full stack</p>
+    <p class="lede">I build platforms end to end, from Rails APIs and data flows to the React, Angular and Vue.js front ends that use them. In production since 2012.</p>
+    <div class="actions">
+      <a class="button" href="#hire">Work with me</a>
+      <a class="button quiet" href="#works">View my work</a>
+    </div>
+  </div>
+
+  <div class="stage">
+    <!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem " data-gem="open" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+
+    <div class="stones" aria-hidden="true">
+      <i data-parallax="-0.35" style="left:4%; top:34%; width:3.4rem"><!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" style="--gem:#149eca" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+</i>
+      <i data-parallax="0.25" style="left:19%; top:4%; width:2.3rem"><!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" style="--gem:#a02bd1" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+</i>
+      <i data-parallax="-0.2" style="left:95%; top:0; width:2.7rem"><!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" style="--gem:#2fa674" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+</i>
+      <i data-parallax="0.3" style="left:20%; top:62%; width:1.9rem"><!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" style="--gem:#e0a100" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+</i>
+    </div>
+    <div class="panel editor console" data-parallax="0.08">
+      <p class="tab">rails console</p>
+      <div class="log" id="log" role="log" aria-label="Console output" tabindex="0">
+        <p>erwin = Engineer.find_by(github: "rewin0087")</p>
+        <output>#&lt;Engineer name: "Erwin Seribo", level: "senior",
+  language: "Ruby", works_on: "full stack", since: 2012&gt;</output>
+      </div>
+      <div class="commands" role="group" aria-label="Run a command">
+        <button type="button">erwin.stack</button>
+        <button type="button">erwin.years_with(:rails)</button>
+        <button type="button">erwin.industries</button>
+        <button type="button">erwin.available?</button>
       </div>
     </div>
   </div>
-  <div class="circle-content"></div>
-<script>
-  $(document).ready(function() {
-    for(let a = 0; a < 100; a++) {
-      const circleContainer = $('<div class="circle-container"></div>');
-      const circle = $('<div class="circle"></div>');
-      circleContainer.append(circle);
+</section>
 
-      $('.circle-content').append(circleContainer);
-    }
-  })
-</script>
-</div>
-<div class="about-me dark section" id="about">
-  <div class="container">
-    <div class="row mb-5 align-items-end">
-      <div class="col-lg-7">
-        <p class="eyebrow">About</p>
-        <h1 class="white-title title mb-3">Who I Am</h1>
-        <p class="about-lede">Seasoned fullstack engineer delivering scalable web products, API platforms, and high-converting e-commerce experiences.</p>
-      </div>
-      <div class="col-lg-5 text-lg-end">
-        <div class="about-tags">
-          <span class="tag">Ruby on Rails</span>
-          <span class="tag">Node.js</span>
-          <span class="tag">GraphQL</span>
-          <span class="tag">Shopify</span>
-          <span class="tag">React</span>
-          <span class="tag">Docker</span>
-        </div>
+<section id="about">
+  <h2 data-reveal="wipe">Who I am</h2>
+  <div class="about panel" data-reveal>
+    <img src="/assets/images/me.jpg" width="231" height="267" alt="Erwin Seribo" loading="lazy">
+    <div class="prose">
+      <p class="lede">I deliver reliable, maintainable software for teams that care about performance and long-term stability.</p>
+      <p>Ruby on Rails is my home ground, and I work across the full stack: front ends in React, Next.js, Angular and Vue.js, and services in Node.js with Express.js and Koa.js, or Python with FastAPI.</p>
+      <p>I mentor teams, refine delivery workflows, and consistently ship ahead of schedule. I use AI tools like Claude Code and Cursor to move faster while maintaining quality.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Years of experience</dt><dd><span data-start-year="2012">14</span>+</dd></div>
+      <div><dt>Projects shipped</dt><dd>30+</dd></div>
+      <div><dt>Client countries</dt><dd>9</dd></div>
+      <div><dt>Target uptime</dt><dd>99.9%</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="stack">
+  <h2 data-reveal="wipe">Ruby first, full stack</h2>
+  <p class="lede">Rails is where I am strongest. I also build the front end, and services in Node.js and Python when they fit better.</p>
+  <div class="stack">
+    <div class="panel ruby" data-reveal>
+      <!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+
+      <div>
+        <h3>Ruby on Rails</h3>
+        <p><span data-start-year="2012">14</span> years of building APIs, platforms and e-commerce, with Hanami, GraphQL and RSpec alongside.</p>
       </div>
     </div>
-    <div class="row g-4 align-items-center">
-      <div class="col-lg-4">
-        <div class="about-card">
-          <div class="about-photo-wrap">
-            <img src="/assets/images/me.jpg" class="about-photo" alt="Erwin Seribo">
-          </div>
-          <div class="about-meta">
-            <h3>Erwin Seribo</h3>
-            <p>Fullstack Software Engineer</p>
-          </div>
-          <div class="about-stats">
-            <div class="stat">
-              <span class="stat-value"><span class="exp-year" data-start-year="2012"></span>+</span>
-              <span class="stat-label">Years experience</span>
-            </div>
-            <div class="stat">
-              <span class="stat-value">30+</span>
-              <span class="stat-label">Projects shipped</span>
-            </div>
-            <div class="stat">
-              <span class="stat-value">6</span>
-              <span class="stat-label">Core platforms</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-lg-8">
-        <div class="about-panel">
-          <p class="text-content">I design and deliver reliable, maintainable software for teams that prioritize user experience, performance, and long-term stability.</p>
-          <p class="text-content">My core stack includes Ruby on Rails, Node.js, GraphQL, Shopify, Express.js, Koa.js, FastAPI and modern front-end frameworks such as ReactJs, NextJs, VueJs, and AngularJs. Using styling libraries like Tailwind CSS, ChadCN and Material CSS</p>
-          <p class="text-content">I thrive in collaborative environments, mentoring teams, refining delivery workflows, and consistently shipping ahead of schedule.</p>
-          <p class="text-content">I also leverage AI-assisted development with tools like GitHub Copilot, VS Code AI agents, and vibe coding practices to accelerate delivery while maintaining quality.</p>
-          <div class="about-highlights">
-            <div class="highlight">
-              <h4>Product engineering</h4>
-              <p>Turn business goals into scalable architectures and polished user experiences.</p>
-            </div>
-            <div class="highlight">
-              <h4>System reliability</h4>
-              <p>Design API and data flows that are resilient, observable, and secure.</p>
-            </div>
-          </div>
-          <div class="about-actions d-flex flex-column flex-sm-row gap-3">
-            <a class="btn btn-outline-light scroll-to" href="#hire">Let us collaborate</a>
-            <a class="btn btn-primary scroll-to" href="#works">Explore my work</a>
-          </div>
-        </div>
-      </div>
+    <div class="panel" data-reveal>
+      <h3>Frontend</h3>
+      <ul>
+        <li><!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" style="--gem:#149eca" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+ React</li>
+        <li><!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" style="--gem:#a02bd1" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+ Angular</li>
+        <li><!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" style="--gem:#2fa674" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+ Vue.js</li>
+      </ul>
+    </div>
+    <div class="panel" data-reveal>
+      <h3>Node.js</h3>
+      <ul>
+        <li><!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" style="--gem:#5a9a3c" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+ Express.js</li>
+        <li><!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" style="--gem:#5a9a3c" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+ Koa.js</li>
+      </ul>
+    </div>
+    <div class="panel" data-reveal>
+      <h3>Python</h3>
+      <ul>
+        <li><!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem stone" style="--gem:#e0a100" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
+ FastAPI</li>
+      </ul>
     </div>
   </div>
-  <div class="stars-content"></div>
-<script>
-  $(document).ready(function() {
-  const container = $('<div class="stars"></div>');
+</section>
 
-    for(let a = 0; a < 100; a++) {
-      const item = $('<div class="star"></div>');
-      container.append(item);
+<section id="career">
+  <h2 data-reveal="wipe">How I work</h2>
+  <p class="lede">I build with AI tools like Claude Code and Cursor. They speed up the work, and people approve the plan, the code and the release.</p>
 
-      $('.stars-content').append(container);
-    }
-  })
-</script>
-</div>
-<div class="my-career section" id="career">
-  <div class="container">
-    <div class="row align-items-center g-5">
-      <div class="col-lg-7">
-        <p class="eyebrow">Career</p>
-        <h1 class="black-title title mb-3">What I Do</h1>
-        <p class="career-lede">Strategic delivery partner focused on end-to-end execution, stakeholder alignment, and measurable impact.</p>
-        <div class="career-list">
-          <div class="career-item">
-            <span class="career-icon">01</span>
-            <h4>Discovery to delivery</h4>
-            <p>Translate business goals into scoped roadmaps, technical plans, and delivery milestones.</p>
-          </div>
-          <div class="career-item">
-            <span class="career-icon">02</span>
-            <h4>Quality and observability</h4>
-            <p>Build with testing, monitoring, and incident readiness to protect uptime and trust.</p>
-          </div>
-          <div class="career-item">
-            <span class="career-icon">03</span>
-            <h4>Technical leadership</h4>
-            <p>Drive standards, code reviews, and documentation that keep teams aligned and fast.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-lg-5">
-        <div class="career-panel">
-          <div class="panel-header">
-            <span class="panel-dot"></span>
-            <span class="panel-dot"></span>
-            <span class="panel-dot"></span>
-            <span class="panel-title">Delivery Console</span>
-            <span class="panel-status">Live</span>
-          </div>
-          <div class="panel-body">
-            <div class="career-metrics">
-              <div class="metric">
-                <span class="metric-value"><span class="exp-year" data-start-year="2012"></span>+</span>
-                <span class="metric-label">Years in production</span>
-              </div>
-              <div class="metric">
-                <span class="metric-value">99.9%</span>
-                <span class="metric-label">Target uptime</span>
-              </div>
-              <div class="metric">
-                <span class="metric-value">24/7</span>
-                <span class="metric-label">Ops readiness</span>
-              </div>
-            </div>
-            <div class="career-stack">
-              <span class="stack-pill">Discovery</span>
-              <span class="stack-pill">QA Strategy</span>
-              <span class="stack-pill">SLOs</span>
-              <span class="stack-pill">Monitoring</span>
-              <span class="stack-pill">Release Mgmt</span>
-            </div>
-            <div class="career-code">
-              <p class="code-title">Execution loop</p>
-              <pre><code>Align -> Design -> Build -> Validate -> Scale</code></pre>
-            </div>
-          </div>
-        </div>
-      </div>
+  <div class="panel editor workflow" data-reveal>
+    <p class="tab">workflow.rb</p>
+    <div class="spec-body">
+      <p class="spec-title">loop <b>do</b></p>
+      <ol data-flow>
+        <li><h3>Understand</h3><p>Start from the raw requirements for the feature or bug.</p></li>
+        <li><h3>Plan</h3><p>Investigate with Claude Code, using skills I have refined to match the way I work. The result is a detailed plan with a to-do list, caveats and the factors to weigh.</p></li>
+        <li><h3>Propose</h3><p>Share the plan before writing any code.</p><strong>Plan approved</strong></li>
+        <li><h3>Build</h3><p>Implement and enhance the ticket, benchmark it, explore edge cases, and write the tests.</p></li>
+        <li><h3>Verify</h3><p>Review my own code and run my own QA, then write the implementation summary, QA notes and testing scenarios.</p></li>
+        <li><h3>Review</h3><p>Raise a pull request with a complete overview and address every review comment.</p><strong>Code approved</strong></li>
+        <li><h3>Stage</h3><p>Test on staging.</p><strong>QA signed off</strong></li>
+        <li><h3>Ship</h3><p>Merge and deploy through the deployment pipeline, then pick up the next ticket.</p></li>
+      </ol>
+      <p class="spec-title"><b>end</b></p>
     </div>
   </div>
-</div>
-<div class="my-expertise dark section parallax-section" id="expertise" data-parallax-speed="0.35">
-  <div class="container">
-    <div class="row mb-5 align-items-end">
-      <div class="col-lg-7">
-        <p class="eyebrow">Expertise</p>
-        <h1 class="white-title title mb-3">Modern Engineering Stack</h1>
-        <p class="expertise-lede">High-performance web platforms, API ecosystems, and AI-accelerated workflows built with today’s most trusted tools.</p>
-      </div>
-      <div class="col-lg-5 text-lg-end">
-        <div class="expertise-callout">AI-first delivery with VS Code + Copilot + Claude</div>
-      </div>
-    </div>
 
-    <div class="expertise-grid">
-      <div class="expertise-card">
-        <h4>Core Platforms</h4>
-        <p>Scalable backends and e-commerce foundations.</p>
-        <div class="logo-row">
-          <span class="expertise-pill">Ruby on Rails</span>
-          <span class="expertise-pill">GraphQL</span>
-          <span class="expertise-pill">Docker</span>
-          <span class="expertise-pill">Inertia Rails</span>
-          <span class="expertise-pill">FastAPI</span>
-          <span class="expertise-pill">Express.js and Koa.js</span>
-        </div>
-      </div>
-
-      <div class="expertise-card">
-        <h4>Frontend Experiences</h4>
-        <p>Polished, responsive UI with modern frameworks.</p>
-        <div class="logo-row">
-          <span class="expertise-pill">ReactJs/NextJs</span>
-          <span class="expertise-pill">VueJs</span>
-          <span class="expertise-pill">AngularJs</span>
-          <span class="expertise-pill">Inertia Rails</span>
-          <span class="expertise-pill">TailwindCSS and Chadcn</span>
-        </div>
-      </div>
-
-      <div class="expertise-card">
-        <h4>AI Tooling</h4>
-        <p>AI-assisted coding and intelligent delivery workflows.</p>
-        <div class="logo-row">
-          <span class="expertise-pill">GitHub Copilot</span>
-          <span class="expertise-pill">VS Code</span>
-          <span class="expertise-pill">ChatGPT</span>
-          <span class="expertise-pill">Claude</span>
-          <span class="expertise-pill">Cursor</span>
-        </div>
-      </div>
+  <div class="panel editor specs" data-reveal>
+    <p class="tab">rspec --format documentation</p>
+    <div class="spec-body">
+      <p class="spec-title">Erwin, as a senior engineer</p>
+      <ul data-flow>
+        <li><h3>Discovery to delivery</h3><p>translates business goals into scoped roadmaps, technical plans and delivery milestones</p></li>
+        <li><h3>Quality and observability</h3><p>builds with testing, monitoring and incident readiness to protect uptime and trust</p></li>
+        <li><h3>Technical leadership</h3><p>drives standards, code reviews and documentation that keep teams aligned and fast</p></li>
+      </ul>
+      <p class="spec-end">Finished in <span data-start-year="2012">14</span> years. <strong>3 examples, 0 failures</strong></p>
     </div>
   </div>
-</div>
-<div class="my-skills section" id="skills">
-  <div class="container">
-    <div class="row mb-5 align-items-end">
-      <div class="col-lg-7">
-        <p class="eyebrow">Skills</p>
-        <h1 class="black-title title mb-3">Technical Skills Matrix</h1>
-        <p class="skills-lede">A focused view of my primary and secondary capabilities, shaped by real-world delivery experience.</p>
-      </div>
-      <div class="col-lg-5 text-lg-end">
-        <div class="skills-callout">Measured by years of hands-on delivery</div>
-      </div>
+</section>
+
+<section id="system">
+  <h2 data-reveal="wipe">Systems I build</h2>
+  <p class="lede">Follow a request through the kind of platform I work on, using the tools I know best.</p>
+  <ol class="system" data-flow>
+    <li class="panel">
+      <h3>Edge</h3>
+      <p>Routes traffic and serves cached assets close to the user.</p>
+      <ul><li>Route 53</li><li>CloudFront</li></ul>
+    </li>
+    <li class="panel">
+      <h3>API</h3>
+      <p>Rails endpoints with clear contracts, covered by specs.</p>
+      <ul><li>Ruby on Rails</li><li>GraphQL</li><li>REST</li><li>RSpec</li></ul>
+    </li>
+    <li class="panel">
+      <h3>Events</h3>
+      <p>Moves slow work out of the request so the API stays quick.</p>
+      <ul><li>Kafka</li></ul>
+    </li>
+    <li class="panel">
+      <h3>Data</h3>
+      <p>Models and storage built to stay correct as they grow.</p>
+      <ul><li>Postgres</li><li>MySQL</li><li>Cassandra</li><li>S3</li></ul>
+    </li>
+  </ol>
+  <p class="platform panel" data-reveal><strong>Runs on</strong> Docker, Kubernetes, Helm and AWS ECS, <strong>watched by</strong> CloudWatch</p>
+</section>
+
+
+<section id="skills">
+  <h2 data-reveal="wipe">Skills</h2>
+  <p class="lede">Measured by years of hands-on delivery.</p>
+  <div class="skills">
+    
+    <div class="panel lead" data-reveal>
+      
+      <h3>Backend</h3>
+      <ul>
+        
+        
+        <li style="--level:90%">Ruby, Rails, Hanami <small><span data-start-year="2012">14</span> years</small></li>
+        
+        
+        <li style="--level:90%">RSpec, Cucumber, Capybara <small><span data-start-year="2012">14</span> years</small></li>
+        
+        
+        <li style="--level:90%">REST, SOAP <small><span data-start-year="2012">14</span> years</small></li>
+        
+        
+        <li style="--level:80%">GraphQL <small><span data-start-year="2012">14</span> years</small></li>
+        
+        
+        <li style="--level:80%">MySQL, Postgres, SQLite, Cassandra, MariaDB <small><span>10</span> years</small></li>
+        
+        
+        <li style="--level:70%">Express.js, Koa.js, FastAPI <small><span>2</span> years</small></li>
+        
+        
+        <li style="--level:70%">Kafka <small><span>2</span> years</small></li>
+        
+      </ul>
+      
     </div>
-
-    <div class="skills-grid">
-      <div class="skills-card skills-card-wide">
-        <h3>Primary Skills</h3>
-
-        <div class="skills-split">
-          <div class="skill-group">
-            <h4>General skills</h4>
-
-            <div class="skill-list">
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Web development</span>
-                <span class="skill-years" data-start-year="2012"></span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Web development" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 90%">90%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Agile | Scrum | Kanban</span>
-                <span class="skill-years" data-start-year="2012"></span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Agile | Scrum | Kanban" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 90%">90%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Jira | Trello | Asana | Notion</span>
-                <span class="skill-years" data-start-year="2014"></span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Jira | Trello | Asana | Notion" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 80%">80%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Git</span>
-                <span class="skill-years" data-start-year="2012"></span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Git" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 90%">90%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">AWS (EC2 | RDS | S3 | Route 53 | Cloudfront | ECS | Cloudwatch)</span>
-                <span class="skill-years" data-start-year="2014"></span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="AWS" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 80%">80%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Heroku | Digital Ocean | Azure</span>
-                <span class="skill-years" data-start-year="2013"></span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Heroku | Digital Ocean | Azure" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 80%">80%</span>
-              </div>
-            </div>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h4>Backend skills</h4>
-
-            <div class="skill-list">
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">Ruby | Ruby on Rails | API | Hanami </span>
-                  <span class="skill-years" data-start-year="2012"></span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="Ruby | Ruby on Rails | API | Hanami" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 90%">90%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">Rspec | Cucumber | Capybara</span>
-                  <span class="skill-years" data-start-year="2012"></span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="Rspec | Cucumber | Capybara" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 90%">90%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">REST | SOAP</span>
-                  <span class="skill-years" data-start-year="2012"></span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="REST | SOAP" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 90%">90%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">GraphQL</span>
-                  <span class="skill-years" data-start-year="2012"></span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="GraphQL" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 80%">80%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">Mysql | Postgres | Sqlite | Cassandra | Mariadb</span>
-                  <span class="skill-years">10 years</span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="Mysql | Postgres | Sqlite | Cassandra | Mariadb" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 80%">80%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">Express.js | Koa.js | FastAPI</span>
-                  <span class="skill-years">2 years</span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="Express.js | Koa.js | FastAPI" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 70%">70%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">Kafka</span>
-                  <span class="skill-years">2 years</span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="Kafka" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 70%">70%</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <h4>Frontend skills</h4>
-
-            <div class="skill-list">
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">Nodejs | Typescript | ES6</span>
-                  <span class="skill-years" data-start-year="2016"></span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="Nodejs" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 80%">80%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">React Js and Next Js</span>
-                  <span class="skill-years" data-start-year="2016"></span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="React Js and Next Js" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 80%">80%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">Angular Js | Vue Js | Jest | Jasminejs</span>
-                  <span class="skill-years">5 years</span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="Angular Js" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 80%">80%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">Html | Html5 | Css | Css3 | Less | Scss | Sass</span>
-                  <span class="skill-years" data-start-year="2014"></span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="Css | Css3 | Less | Scss | Sass" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 90%">90%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">Javascript | Jquery</span>
-                  <span class="skill-years" data-start-year="2012"></span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="Javascript | Jquery" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 90%">90%</span>
-                </div>
-              </div>
-
-              <div class="skill-row">
-                <div class="skill-meta">
-                  <span class="skill-name">Tailwind CSS | Materialize | ChadCN | Twitter Bootstrap</span>
-                  <span class="skill-years" data-start-year="2014"></span>
-                </div>
-                <div class="skill-bar" role="progressbar" aria-label="Tailwind CSS | Materialize | ChadCN | Twitter Bootstrap" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                  <span style="width: 90%">90%</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+    
+    <div class="panel noted" data-reveal>
+      
+      <div>
+        <h3>AI-assisted development <small><span data-start-year="2023">3</span> years</small></h3>
+        <p>I build Claude Code skills that automate the instructions I would otherwise repeat during development, and I keep learning new ways to work with AI.</p>
       </div>
-      <div class="skills-card skills-card-wide">
-        <div class="skills-card-header">
-          <h3>Secondary Skills</h3>
-          <span class="skills-tag">Supporting tools</span>
-        </div>
+      <ul><li>Claude Code</li><li>Claude Code skills</li><li>AI agents</li><li>Agentic AI</li><li>MCP</li></ul>
+      
+    </div>
+    
+    <div class="panel" data-reveal>
+      
+      <h3>Platform and process</h3>
+      <ul>
+        
+        
+        <li style="--level:90%">Web development <small><span data-start-year="2012">14</span> years</small></li>
+        
+        
+        <li style="--level:90%">Agile, Scrum, Kanban <small><span data-start-year="2012">14</span> years</small></li>
+        
+        
+        <li style="--level:90%">Git <small><span data-start-year="2012">14</span> years</small></li>
+        
+        
+        <li style="--level:80%">Heroku, Digital Ocean, Azure <small><span data-start-year="2013">13</span> years</small></li>
+        
+        
+        <li style="--level:80%">AWS (EC2, RDS, S3, Route 53, CloudFront, ECS, CloudWatch) <small><span data-start-year="2014">12</span> years</small></li>
+        
+        
+        <li style="--level:80%">Jira, Trello, Asana, Notion <small><span data-start-year="2014">12</span> years</small></li>
+        
+      </ul>
+      
+    </div>
+    
+    <div class="panel" data-reveal>
+      
+      <h3>Frontend</h3>
+      <ul>
+        
+        
+        <li style="--level:90%">JavaScript, jQuery <small><span data-start-year="2012">14</span> years</small></li>
+        
+        
+        <li style="--level:90%">HTML, CSS, Less, Sass <small><span data-start-year="2014">12</span> years</small></li>
+        
+        
+        <li style="--level:90%">Tailwind CSS, shadcn/ui, Materialize, Bootstrap <small><span data-start-year="2014">12</span> years</small></li>
+        
+        
+        <li style="--level:80%">Node.js, TypeScript, ES6 <small><span data-start-year="2016">10</span> years</small></li>
+        
+        
+        <li style="--level:80%">React, Next.js <small><span data-start-year="2016">10</span> years</small></li>
+        
+        
+        <li style="--level:80%">Angular, Vue, Jest, Jasmine <small><span>5</span> years</small></li>
+        
+      </ul>
+      
+    </div>
+    
+    <div class="panel" data-reveal>
+      
+      <h3>Also worked with</h3>
+      <ul>
+        
+        
+        <li style="--level:80%">Vagrant, VirtualBox <small><span>8</span> years</small></li>
+        
+        
+        <li style="--level:80%">SVN <small><span>1</span> year</small></li>
+        
+        
+        <li style="--level:70%">Docker, Kubernetes, Helm <small><span>5</span> years</small></li>
+        
+        
+        <li style="--level:70%">Java <small><span>5</span> years</small></li>
+        
+        
+        <li style="--level:70%">Android development <small><span>5</span> years</small></li>
+        
+        
+        <li style="--level:70%">PHP, Laravel <small><span>5</span> years</small></li>
+        
+        
+        <li style="--level:70%">Shopify, Shopify API and apps <small><span>2</span> years</small></li>
+        
+        
+        <li style="--level:60%">Python <small><span>2</span> years</small></li>
+        
+        
+        <li style="--level:50%">Elixir, Phoenix <small><span>1</span> year</small></li>
+        
+      </ul>
+      
+    </div>
+    
+  </div>
+</section>
 
-        <div class="skills-two-col">
-          <div class="skill-group">
-            <div class="skill-list">
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Elixir | Phoenix</span>
-                <span class="skill-years">1 year</span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Elixir | Phoenix" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 50%">50%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Java</span>
-                <span class="skill-years">5 years</span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Java" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 70%">70%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Android Development</span>
-                <span class="skill-years">5 years</span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Android Development" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 70%">70%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Svn</span>
-                <span class="skill-years">1 year</span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Svn" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 80%">80%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Docker | Kubernetes | Helm</span>
-                <span class="skill-years">5 years</span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Docker | Kubernetes | Helm" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 70%">70%</span>
-              </div>
-            </div>
-            </div>
-          </div>
-
-          <div class="skill-group">
-            <div class="skill-list">
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Vagrant | Virtualbox</span>
-                <span class="skill-years">8 years</span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Vagrant | Virtualbox" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 80%">80%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Shopify | Shopify API | Shopify App development</span>
-                <span class="skill-years">2 years</span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Shopify" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 70%">70%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Python</span>
-                <span class="skill-years">2 years</span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Python" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 60%">60%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">PHP</span>
-                <span class="skill-years">5 years</span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="PHP" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 70%">70%</span>
-              </div>
-            </div>
-
-            <div class="skill-row">
-              <div class="skill-meta">
-                <span class="skill-name">Laravel</span>
-                <span class="skill-years">5 years</span>
-              </div>
-              <div class="skill-bar" role="progressbar" aria-label="Laravel" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-                <span style="width: 70%">70%</span>
-              </div>
-            </div>
-            </div>
-          </div>
-        </div>
-      </div>
+<section id="works">
+  <h2 data-reveal="wipe">Platforms I have built</h2>
+  <div class="panel editor" data-reveal>
+    <p class="tab">rails routes</p>
+    <div class="rows">
+      <div><h3><b>GET</b> /fintech</h3><p>Mortgage platforms, brokers and loan applications, bank and loyalty systems</p></div>
+      <div><h3><b>GET</b> /legaltech</h3><p>Legal tech platforms</p></div>
+      <div><h3><b>GET</b> /logistics</h3><p>GPS tracking, cargo shipment tracking, map-based ride-hailing and delivery</p></div>
+      <div><h3><b>GET</b> /commerce</h3><p>E-commerce platforms; food, grocery, and package delivery</p></div>
+      <div><h3><b>GET</b> /healthcare</h3><p>Clinical reservations, schedule and appointment tools</p></div>
+      <div><h3><b>GET</b> /operations</h3><p>Telco SIM management, file management platforms, market research applications</p></div>
+      <div><h3><b>GET</b> /marketing</h3><p>Brochure websites, events and campaign apps, learning and educational platforms</p></div>
     </div>
   </div>
-</div>
 
-<div class="my-work dark section" id="works">
-  <div class="container">
-    <div class="row mb-5 align-items-end">
-      <div class="col-lg-7">
-        <p class="eyebrow">Work</p>
-        <h1 class="white-title title mb-3">Platforms I Have Built</h1>
-        <p class="work-lede">A spectrum of real-world platforms, from consumer apps to enterprise systems, shipped with reliability and polish.</p>
-      </div>
-      <div class="col-lg-5 text-lg-end">
-        <div class="work-callout">Product + Platform Delivery</div>
-      </div>
-    </div>
+  <h3 class="flags-title">Clients in nine countries</h3>
+  <ul class="flags">
+    
+    
+    <li><img src="/assets/images/ph.jpg" alt="" width="60" height="40" loading="lazy">Philippines</li>
+    
+    <li><img src="/assets/images/us.jpg" alt="" width="60" height="40" loading="lazy">United States</li>
+    
+    <li><img src="/assets/images/fr.jpg" alt="" width="60" height="40" loading="lazy">France</li>
+    
+    <li><img src="/assets/images/au.jpg" alt="" width="60" height="40" loading="lazy">Australia</li>
+    
+    <li><img src="/assets/images/nl.jpg" alt="" width="60" height="40" loading="lazy">Netherlands</li>
+    
+    <li><img src="/assets/images/uk.jpg" alt="" width="60" height="40" loading="lazy">United Kingdom</li>
+    
+    <li><img src="/assets/images/jp.jpg" alt="" width="60" height="40" loading="lazy">Japan</li>
+    
+    <li><img src="/assets/images/sg.jpg" alt="" width="60" height="40" loading="lazy">Singapore</li>
+    
+    <li><img src="/assets/images/is.jpg" alt="" width="60" height="40" loading="lazy">Israel</li>
+    
+  </ul>
+</section>
 
-    <div class="work-grid">
-      <div class="work-card">
-        <span class="work-tag">Marketing</span>
-        <h4>Brand & campaign platforms</h4>
-        <div class="work-items">
-          <span>Brochure websites</span>
-          <span>Events and campaign apps</span>
-          <span>Learning and educational platforms</span>
-        </div>
-      </div>
-
-      <div class="work-card">
-        <span class="work-tag">Logistics</span>
-        <h4>Mobility & tracking systems</h4>
-        <div class="work-items">
-          <span>GPS tracking applications</span>
-          <span>Cargo shipment tracking</span>
-          <span>Map-based ride-hailing and delivery</span>
-        </div>
-      </div>
-
-      <div class="work-card">
-        <span class="work-tag">Fintech</span>
-        <h4>Finance and loyalty products</h4>
-        <div class="work-items">
-          <span>Mortgage platforms</span>
-          <span>Brokers and loan applications</span>
-          <span>Bank and loyalty systems</span>
-        </div>
-      </div>
-
-      <div class="work-card">
-        <span class="work-tag">Healthcare</span>
-        <h4>Scheduling & clinical systems</h4>
-        <div class="work-items">
-          <span>Clinical reservation applications</span>
-          <span>Schedule and appointment tools</span>
-        </div>
-      </div>
-
-      <div class="work-card">
-        <span class="work-tag">Operations</span>
-        <h4>Enterprise management tools</h4>
-        <div class="work-items">
-          <span>Telco SIM management</span>
-          <span>File management platforms</span>
-          <span>Market research applications</span>
-        </div>
-      </div>
-
-      <div class="work-card">
-        <span class="work-tag">Commerce</span>
-        <h4>Digital retail experiences</h4>
-        <div class="work-items">
-          <span>E-commerce platforms</span>
-          <span>Food, grocery, and package delivery</span>
-        </div>
-      </div>
-    </div>
+<section id="location" class="location">
+  <div class="prose">
+    <h2 data-reveal="wipe">Based in the Philippines</h2>
+    <p class="lede">Remote-first and comfortable working across time zones.<span class="clock"> It is <time id="clock"></time> for me right now (GMT+8).</span></p>
+    <p>I work with global teams over Slack, Google Meet, Zoom and async updates, with a structured cadence that protects deep focus while keeping everyone in sync.</p>
+    <p>I am equally happy with remote execution and periodic on-site workshops for alignment, planning, and high-impact collaboration.</p>
   </div>
-</div>
+  <div class="map" data-parallax="0.12" role="img" aria-label="Map of the Philippines"></div>
+</section>
 
-<div class="my-work section work-locations">
-  <div class="container">
-    <div class="row mb-5 align-items-end">
-      <div class="col-lg-8">
-        <p class="eyebrow">Global</p>
-        <h1 class="black-title title mb-3">Client Footprint</h1>
-        <p class="work-lede text-dark">Collaborations across North America, Europe, Asia, and Oceania.</p>
-      </div>
-    </div>
-
-    <div class="flag-slider" aria-label="Client footprint slider">
-      <button class="flag-slider-btn flag-slider-prev" type="button" aria-label="Previous countries">&#8592;</button>
-      <div class="flag-slider-viewport">
-        <div class="flag-slider-track">
-          <div class="flag-slide">
-            <div class="flag-tile">
-              <img src="/assets/images/ph.jpg" alt="Philippines" />
-              <span>Philippines</span>
-            </div>
-            <div class="flag-tile">
-              <img src="/assets/images/us.jpg" alt="United States" />
-              <span>United States</span>
-            </div>
-            <div class="flag-tile">
-              <img src="/assets/images/fr.jpg" alt="France" />
-              <span>France</span>
-            </div>
-          </div>
-          <div class="flag-slide">
-            <div class="flag-tile">
-              <img src="/assets/images/au.jpg" alt="Australia" />
-              <span>Australia</span>
-            </div>
-            <div class="flag-tile">
-              <img src="/assets/images/nl.jpg" alt="Netherlands" />
-              <span>Netherlands</span>
-            </div>
-            <div class="flag-tile">
-              <img src="/assets/images/uk.jpg" alt="United Kingdom" />
-              <span>United Kingdom</span>
-            </div>
-          </div>
-          <div class="flag-slide">
-            <div class="flag-tile">
-              <img src="/assets/images/jp.jpg" alt="Japan" />
-              <span>Japan</span>
-            </div>
-            <div class="flag-tile">
-              <img src="/assets/images/sg.jpg" alt="Singapore" />
-              <span>Singapore</span>
-            </div>
-            <div class="flag-tile">
-              <img src="/assets/images/is.jpg" alt="Israel" />
-              <span>Israel</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <button class="flag-slider-btn flag-slider-next" type="button" aria-label="Next countries">&#8594;</button>
-      <div class="flag-slider-dots" role="tablist" aria-label="Client footprint slides">
-        <button class="flag-slider-dot is-active" type="button" data-slide="0" aria-label="Slide 1" aria-pressed="true"></button>
-        <button class="flag-slider-dot" type="button" data-slide="1" aria-label="Slide 2" aria-pressed="false"></button>
-        <button class="flag-slider-dot" type="button" data-slide="2" aria-label="Slide 3" aria-pressed="false"></button>
-      </div>
-    </div>
+<section id="tools">
+  <h2 data-reveal="wipe">Tools I use</h2>
+  <div class="panel editor" data-reveal>
+    <p class="tab">toolkit.js</p>
+    <pre><code><span><b>const</b> toolkit = {</span><span>  machine: <q>"MacBook Pro + external monitor"</q>,</span><span>  editors: [<q>"VS Code"</q>, <q>"Cursor"</q>],</span><span>  ai: [<q>"Claude Code"</q>, <q>"Cursor"</q>, <q>"GitHub Copilot"</q>, <q>"ChatGPT"</q>],</span><span>  terminal: <q>"iTerm with Oh My Zsh"</q>,</span><span>  databases: [<q>"Sequel Pro"</q>, <q>"TablePlus"</q>],</span><span>  qa: [<q>"Chrome"</q>, <q>"Postman"</q>],</span><span>  meetings: [<q>"Slack"</q>, <q>"Google Meet"</q>, <q>"Zoom"</q>],</span><span>}</span></code></pre>
   </div>
-</div>
-<div class="my-location dark section" id="location">
-  <div class="container">
-    <div class="row mb-5 align-items-end">
-      <div class="col-lg-7">
-        <p class="eyebrow">Location</p>
-        <h1 class="white-title title mb-3">Based in the Philippines</h1>
-        <p class="location-lede">Remote-first collaboration with global teams, anchored in a disciplined routine and consistent delivery.</p>
-      </div>
-      <div class="col-lg-5 text-lg-end">
-        <div class="location-callout">Remote + On-site meetups</div>
-      </div>
-    </div>
+</section>
 
-    <div class="location-collage">
-      <div class="location-main">
-        <div class="collage-tile collage-map">
-          <img src="/assets/images/loc.png" alt="Philippines map" />
-        </div>
+<section id="hire" class="hire">
+  <!-- Each facet drifts by --dx/--dy times --split (set in app.js): whole at 0, scattered at 1. --m lightens the facet. -->
+<svg class="gem " data-gem="close" viewBox="0 0 400 340" aria-hidden="true">
+  <polygon points="120,30 20,130 110,130" style="--m:25%; --dx:-170; --dy:-60"/>
+  <polygon points="120,30 200,30 110,130" style="--m:55%; --dx:-90; --dy:-150"/>
+  <polygon points="200,30 110,130 290,130" style="--m:38%; --dx:10; --dy:-210"/>
+  <polygon points="200,30 280,30 290,130" style="--m:12%; --dx:100; --dy:-140"/>
+  <polygon points="280,30 290,130 380,130" style="--m:30%; --dx:180; --dy:-50"/>
+  <polygon points="20,130 110,130 200,330" style="--m:8%; --dx:-190; --dy:90"/>
+  <polygon points="110,130 200,130 200,330" style="--m:42%; --dx:-70; --dy:190"/>
+  <polygon points="200,130 290,130 200,330" style="--m:18%; --dx:60; --dy:240"/>
+  <polygon points="290,130 380,130 200,330" style="--m:0%; --dx:180; --dy:110"/>
+</svg>
 
-        <div class="location-panel">
-          <p class="text-content">Based in the <span>Philippines</span>, I lead remote-first delivery with a structured cadence that protects deep focus while keeping teams in sync.</p>
-          <p class="text-content">I partner seamlessly across time zones using Slack, Google Meet, Zoom, and async updates to keep projects clear, fast, and accountable.</p>
-          <p class="text-content">I am equally comfortable with remote execution and periodic on-site workshops for alignment, planning, and high-impact collaboration.</p>
-        </div>
-      </div>
-
-      <div class="location-grid-collage">
-        <div class="collage-tile collage-tag">
-          <span>GMT+8</span>
-          <p>Primary timezone</p>
-        </div>
-        <div class="collage-tile collage-tag">
-          <span>Remote-first</span>
-          <p>Distributed teams</p>
-        </div>
-        <div class="collage-tile collage-tag">
-          <span>Hybrid-ready</span>
-          <p>On-site meetups</p>
-        </div>
-        <div class="collage-tile collage-tag">
-          <span>Focus mode</span>
-          <p>Deep work blocks</p>
-        </div>
-      </div>
-    </div>
+  <h2 data-reveal="wipe">Need a senior Ruby engineer?</h2>
+  <p class="lede">I can own delivery, unblock your team, and ship with quality. Tell me about the scope and priorities. I usually reply within 24 to 48 hours.</p>
+  <div class="actions">
+    <a class="button" href="mailto:erwin_rulezzz87@yahoo.com">Send an email</a>
+    <a class="button quiet" href="https://www.linkedin.com/in/erwin-seribo-baab306a/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="button quiet" href="https://github.com/rewin0087" target="_blank" rel="noopener">GitHub</a>
   </div>
-</div>
-<div class="my-tools section" id="tools">
-  <div class="container">
-    <div class="row">
-      <div class="col-md-12">
-        <p class="eyebrow">Development Environment</p>
-        <h1 class="black-title title mb-5">Tools I'm using</h1>
+  <footer>© <span class="current-year">2026</span> Erwin Seribo</footer>
+</section>
 
-        <div class="row">
-          <div class="col-md-7">
-            <p class="text-content">I work on a MacBook Pro with an external monitor and a streamlined development setup optimized for speed and reliability.</p>
-            <p class="text-content">My environment is built to support long-lived projects, consistent performance, and clean delivery.</p>
 
-            <p class="text-content"><strong>Core tools:</strong></p>
-            <p class="text-content">Editors: VS Code and Cursor.</p>
-            <p class="text-content">AI assistants: GitHub Copilot, ChatGPT, and Claude for coding support and reviews.</p>
-            <p class="text-content">Terminal: iTerm with Oh My Zsh.</p>
-            <p class="text-content">Databases: Sequel Pro and TablePlus for MySQL and Postgres.</p>
-            <p class="text-content">QA: Chrome for web testing and Postman for APIs.</p>
-            <p class="text-content">Collaboration: Slack, Google Meet, and Zoom.</p>
-          </div>
-
-          <div class="col-md-5 d-flex align-items-center justify-content-center">
-            <div class="code-logo code-logo-dev">
-              <div class="code-line"><span class="code-key">const</span> toolkit = [</div>
-              <div class="code-line">  "VS Code", "Cursor", "Copilot",</div>
-              <div class="code-line">  "ChatGPT", "iTerm", "Postman",</div>
-              <div class="code-line">  "TablePlus", "Slack"</div>
-              <div class="code-line">];</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="my-hire section" id="hire">
-  <div class="container">
-    <div class="hire-grid">
-      <div class="hire-content">
-        <p class="eyebrow">Lets Connect</p>
-        <h1 class="white-title title mb-4">Ready to build something ambitious?</h1>
-        <p class="text-content">If you need a senior engineer who can own delivery, unblock teams, and ship with quality, I would love to learn the scope and priorities.</p>
-        <p class="text-content">I move fast without sacrificing reliability, partner closely with product and design, and deliver production-ready work from discovery to launch.</p>
-
-        <div class="hire-actions">
-          <a href="https://www.linkedin.com/in/erwin-seribo-baab306a/" target="_blank" class="btn btn-outline-light btn-lg">Connect on LinkedIn</a>
-          <a href="mailto:erwin_rulezzz87@yahoo.com" class="btn btn-outline-light btn-lg">Send an email</a>
-        </div>
-      </div>
-
-      <div class="hire-panel">
-        <div class="hire-badge">Available for projects</div>
-        <div class="hire-code">
-          <div class="hire-line"><span>const</span> kickoff = "Discovery call";</div>
-          <div class="hire-line"><span>const</span> scope = ["MVP", "Roadmap", "Delivery"]; </div>
-          <div class="hire-line"><span>const</span> status = "Open";</div>
-        </div>
-        <div class="hire-metrics">
-          <div>
-            <p class="hire-kicker">Response</p>
-            <h4>24-48h</h4>
-          </div>
-          <div>
-            <p class="hire-kicker">Timezone</p>
-            <h4>GMT+8</h4>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+    </main>
+    <div class="statusbar">
+  <span class="progress" aria-hidden="true"></span>
+  <span class="where" aria-hidden="true">~/<span id="where">home</span></span>
+  <span class="percent" id="percent" aria-hidden="true">0%</span>
+  <fieldset class="skins">
+    <legend>Skin</legend>
+    
+    
+    <label title="Glass"><input type="radio" name="skin" value="glass" aria-label="Glass" checked></label>
+    
+    <label title="Crystal"><input type="radio" name="skin" value="crystal" aria-label="Crystal"></label>
+    
+    <label title="Dark Glass"><input type="radio" name="skin" value="dark-glass" aria-label="Dark Glass"></label>
+    
+    <label title="Rainbow"><input type="radio" name="skin" value="rainbow" aria-label="Rainbow"></label>
+    
+    <label title="Blue Light"><input type="radio" name="skin" value="blue-light" aria-label="Blue Light"></label>
+    
+    <output id="skin-name" aria-hidden="true">Glass</output>
+  </fieldset>
 </div>
 
-    </div>
-    <footer>
-      <div class="footer-content">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a class="footer-logo" href="/" aria-label="Erwin Seribo">
-          <img src="/assets/images/logo.png" alt="Erwin Seribo" />
-        </a>
-        <p class="footer-tagline">Senior engineer delivering reliable, modern web platforms.</p>
-      </div>
-
-      <div class="footer-links">
-        <div class="footer-group">
-          <h4>Explore</h4>
-          <ul class="footer-list">
-            <li><a href="#about" class="scroll-to">About</a></li>
-            <li><a href="#career" class="scroll-to">Career</a></li>
-            <li><a href="#expertise" class="scroll-to">Expertise</a></li>
-            <li><a href="#skills" class="scroll-to">Skills</a></li>
-          </ul>
-        </div>
-        <div class="footer-group">
-          <h4>Projects</h4>
-          <ul class="footer-list">
-            <li><a href="#works" class="scroll-to">Works</a></li>
-            <li><a href="#location" class="scroll-to">Location</a></li>
-            <li><a href="#tools" class="scroll-to">Tools</a></li>
-            <li><a href="#hire" class="scroll-to">Hire Me</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-contact">
-        <h4>Lets Talk</h4>
-        <p>Open to senior engineering roles and project-based collaborations.</p>
-        <div class="footer-cta">
-          <a href="mailto:erwin_rulezzz87@yahoo.com" class="btn btn-outline-light">Email me</a>
-          <a href="https://www.linkedin.com/in/erwin-seribo-baab306a/" target="_blank" class="btn btn-outline-light">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <p>© <span class="current-year"></span> Erwin Seribo. All rights reserved.</p>
-      <div class="footer-socials">
-        <a href="https://www.linkedin.com/in/erwin-seribo-baab306a/" target="_blank" aria-label="LinkedIn">
-          <img src="/assets/images/linkedin.png" alt="Linkedin" />
-        </a>
-        <a href="https://github.com/rewin0087" target="_blank" aria-label="GitHub">
-          <img src="/assets/images/github.png" alt="Github" />
-        </a>
-        <a href="mailto:erwin_rulezzz87@yahoo.com" aria-label="Email">
-          <img src="/assets/images/email.png" alt="Send me email" />
-        </a>
-      </div>
-    </div>
-  </div>
-</div>
-    </footer>
-    <script src="/assets/js/app.js"></script>
-    <script src="/assets/js/txrotate.js"></script>
   </body>
 </html>

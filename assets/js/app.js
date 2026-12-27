@@ -1,162 +1,122 @@
-const careerYears = function() {
-  var dateNow = new Date();
-  var currentYear = dateNow.getFullYear();
+const root = document.documentElement
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches
+const $$ = (selector) => [...document.querySelectorAll(selector)]
 
-  $('.exp-year, .skill-years').each(function() {
-    var startYear = parseInt($(this).data('start-year'), 10) || 2012;
-    var totalCareerYears = currentYear - startYear;
-    if ($(this).hasClass('skill-years') && $(this).data('start-year') != undefined) {
-      var label = totalCareerYears === 1 ? ' year' : ' years';
-      $(this).html(totalCareerYears + label);
-    } else if ($(this).hasClass('exp-year')) {
-      $(this).html(totalCareerYears);
-    }
-  });
+// Years since a start year, so the page stays right between builds
+const year = new Date().getFullYear()
+$$("[data-start-year]").forEach((el) => (el.textContent = year - el.dataset.startYear))
+document.querySelector(".current-year").textContent = year
+
+// ---------- Skins: saved in localStorage; the new skin spreads out from the clicked swatch ----------
+const radios = $$("input[name=skin]")
+const showSkin = (radio) => {
+  root.dataset.skin = radio.value
+  radio.checked = true
+  document.getElementById("skin-name").textContent = radio.ariaLabel
+}
+showSkin(radios.find((r) => r.value === root.dataset.skin) || radios[0])
+
+radios.forEach((radio) => radio.addEventListener("change", () => {
+  try { localStorage.setItem("skin", radio.value) } catch {}
+  if (!document.startViewTransition || still) return showSkin(radio)
+  const box = radio.getBoundingClientRect()
+  root.style.setProperty("--x", `${box.x + box.width / 2}px`)
+  root.style.setProperty("--y", `${box.y + box.height / 2}px`)
+  document.startViewTransition(() => showSkin(radio)).ready.catch(() => {}) // skipped when another skin is picked mid-way
+}))
+
+// ---------- Scrolling: parallax, step lists, gems, status bar ----------
+const sections = $$("main > section")
+const links = $$("#menu a")
+const flows = $$("[data-flow]")
+const gems = $$("[data-gem]")
+const layers = $$("[data-parallax]").map((el) => ({ el, speed: +el.dataset.parallax }))
+let marks = []
+
+const measure = () => {
+  layers.forEach((layer) => {
+    layer.el.style.translate = "none"
+    const box = layer.el.getBoundingClientRect()
+    // Layers rest in place at mid-screen; those already visible on load rest at the top of the page
+    const top = box.top + scrollY
+    layer.rest = top < innerHeight ? 0 : top + box.height / 2 - innerHeight / 2
+  })
+  marks = sections.map((section) => section.offsetTop)
+  update()
 }
 
-window.onscroll = function() {myFunction()};
+const update = () => {
+  if (!still) layers.forEach(({ el, speed, rest }) => (el.style.translate = `0 ${((scrollY - rest) * speed).toFixed(1)}px`))
 
-function myFunction() {
-  var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-  var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-  var scrolled = (winScroll / height) * 100;
-  document.getElementById("on-scroll-progress").style.width = scrolled + "%";
+  // Steps light up one by one as their list crosses the screen
+  flows.forEach((flow) => {
+    const box = flow.getBoundingClientRect()
+    const done = still ? 1 : Math.min(1, Math.max(0, (innerHeight * 0.8 - box.top) / Math.max(innerHeight * 0.45, box.height)))
+    flow.style.setProperty("--done", done)
+    ;[...flow.children].forEach((step, i, all) => step.classList.toggle("done", done >= i / (all.length - 1)))
+  })
+
+  const room = root.scrollHeight - innerHeight
+  const read = room > 0 ? Math.min(1, scrollY / room) : 1
+  root.style.setProperty("--read", read)
+  document.getElementById("percent").textContent = `${Math.round(read * 100)}%`
+
+  // The gem breaks apart on the way out of the hero and comes back together at the contact section
+  if (!still) gems.forEach((gem) => {
+    const split = gem.dataset.gem === "open" ? scrollY / innerHeight : (room - scrollY) / innerHeight
+    gem.style.setProperty("--split", Math.min(1, Math.max(0, split)).toFixed(3))
+  })
+
+  const current = read > 0.995 ? sections.at(-1) : sections[Math.max(0, marks.findLastIndex((top) => top <= scrollY + innerHeight * 0.4))]
+  document.getElementById("where").textContent = current.id
+  links.forEach((a) => (a.ariaCurrent = a.hash === `#${current.id}` ? "true" : null))
 }
 
-$(document).ready(function() {
-  careerYears();
+let queued = false
+addEventListener("scroll", () => {
+  if (queued) return
+  queued = true
+  requestAnimationFrame(() => { queued = false; update() })
+}, { passive: true })
+new ResizeObserver(measure).observe(document.body)
 
-  $('.current-year').text(new Date().getFullYear());
+// ---------- Panels come into focus and headings wipe in, once ----------
+const seen = new IntersectionObserver((entries) => entries.forEach(({ isIntersecting, target }) => {
+  if (!isIntersecting) return
+  target.classList.add("seen")
+  seen.unobserve(target)
+}), { rootMargin: "0px 0px -12% 0px" })
+$$("[data-reveal]").forEach((el) => seen.observe(el))
 
-  var navLinks = $('.scroll-to');
-  var sectionTargets = navLinks.map(function() {
-    var href = $(this).attr('href');
-    if (href && href.startsWith('#')) {
-      return $(href);
-    }
-    return null;
-  });
+$$("#menu a").forEach((a) => a.addEventListener("click", () => {
+  const menu = document.getElementById("menu")
+  if (menu.matches(":popover-open")) menu.hidePopover()
+}))
 
-  var setActiveLink = function(targetId) {
-    navLinks.removeAttr('aria-current');
-    navLinks.filter('[href="' + targetId + '"]').attr('aria-current', 'true');
-  };
+// ---------- Hero console: each button runs a command and prints its answer ----------
+const log = document.getElementById("log")
+const answers = {
+  "erwin.stack": `{ ruby:   ["Rails", "Hanami", "RSpec"],
+  node:   ["Express", "Koa"],
+  python: ["FastAPI"],
+  web:    ["React", "Angular", "Vue"],
+  data:   ["Postgres", "MySQL", "Kafka"] }`,
+  "erwin.years_with(:rails)": String(year - 2012),
+  "erwin.industries": `["fintech", "legaltech", "logistics", "commerce",
+   "healthcare", "operations", "marketing"]`,
+  "erwin.available?": "true"
+}
+$$(".commands button").forEach((button) => button.addEventListener("click", () => {
+  const input = document.createElement("p")
+  const output = document.createElement("output")
+  input.textContent = button.textContent
+  output.textContent = answers[button.textContent]
+  log.append(input, output)
+  log.scrollTop = log.scrollHeight
+}))
 
-  var parallaxSections = $('[data-parallax-speed]');
-  var parallaxTicking = false;
-
-  var updateParallax = function() {
-    if (window.matchMedia('(max-width: 800px)').matches) {
-      parallaxSections.css('background-position', 'center 0');
-      parallaxTicking = false;
-      return;
-    }
-
-    parallaxSections.each(function() {
-      var section = $(this);
-      var speed = parseFloat(section.data('parallax-speed')) || 0.2;
-      var offset = $(window).scrollTop() - section.offset().top;
-      var yPos = Math.round(offset * speed);
-      section.css('background-position', 'center ' + yPos + 'px');
-    });
-
-    parallaxTicking = false;
-  };
-
-  var requestParallax = function() {
-    if (parallaxTicking) {
-      return;
-    }
-    parallaxTicking = true;
-    window.requestAnimationFrame(updateParallax);
-  };
-
-  $(document).on('scroll', function() {
-    const nowScrollTop = $(this).scrollTop();
-
-    if (nowScrollTop > 700){
-      $('.header-content .navbar').addClass('full');
-    } else {
-      $('.header-content .navbar').removeClass('full');
-    }
-
-    var scrollPosition = nowScrollTop + 160;
-    var activeId = null;
-
-    sectionTargets.each(function() {
-      if (!this.length) {
-        return;
-      }
-      if (this.offset().top <= scrollPosition) {
-        activeId = '#' + this.attr('id');
-      }
-    });
-
-    if (activeId) {
-      setActiveLink(activeId);
-    }
-
-    requestParallax();
-  });
-
-  $('.scroll-to').on('click', function(e) {
-    e.preventDefault();
-    const body = $('body');
-    const target = $($(this).attr('href'));
-    var position = target.offset().top - body.offset().top + body.scrollTop();
-
-    setActiveLink($(this).attr('href'));
-
-    $('#bdNavbar').offcanvas('hide')
-    $('body, html').animate({ scrollTop: position });
-
-    return false;
-  });
-
-  updateParallax();
-  $(window).on('resize', updateParallax);
-
-  $('.flag-slider').each(function() {
-    var slider = $(this);
-    var track = slider.find('.flag-slider-track');
-    var slides = slider.find('.flag-slide');
-    var dots = slider.find('.flag-slider-dot');
-    var prevBtn = slider.find('.flag-slider-prev');
-    var nextBtn = slider.find('.flag-slider-next');
-    var index = 0;
-    var total = slides.length;
-
-    var updateSlider = function() {
-      var offset = index * 100;
-      track.css('transform', 'translateX(-' + offset + '%)');
-      dots.removeClass('is-active').attr('aria-pressed', 'false');
-      dots.filter('[data-slide="' + index + '"]').addClass('is-active').attr('aria-pressed', 'true');
-      prevBtn.prop('disabled', index === 0);
-      nextBtn.prop('disabled', index === total - 1);
-    };
-
-    prevBtn.on('click', function() {
-      if (index > 0) {
-        index -= 1;
-        updateSlider();
-      }
-    });
-
-    nextBtn.on('click', function() {
-      if (index < total - 1) {
-        index += 1;
-        updateSlider();
-      }
-    });
-
-    dots.on('click', function() {
-      var target = parseInt($(this).data('slide'), 10);
-      if (!isNaN(target)) {
-        index = target;
-        updateSlider();
-      }
-    });
-
-    updateSlider();
-  });
-});
+// ---------- Local time in the Philippines ----------
+const clock = document.getElementById("clock")
+const tick = () => (clock.textContent = new Date().toLocaleTimeString("en-US", { timeZone: "Asia/Manila", hour: "numeric", minute: "2-digit" }))
+tick()
+setInterval(tick, 10000)
